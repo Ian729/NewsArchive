@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
-* Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.
-* 加迪·艾森科特（Gadi Eisenkot）是一位中右翼的前总参谋长，他成功组建了少数派政府，并取代本雅明·内塔尼亚胡（Benjamin Netanyahu）成为以色列总理。
-* President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.
-* 俄罗斯总统弗拉基米尔·V·普京在年度新闻发布会上对乌克兰的欧洲盟友进行了猛烈抨击。
-* Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.
-* 廉价的爆炸性无人机曾主要用于乡村战场，但现在正日益威胁到城市和城镇的平民。
-* The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.
-* 此举是该国一项计划的组成部分，旨在随着其与美国关系恶化，提升其在国内和国外收集情报的能力。
-* The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.
-* 这是英国首次对一个国家实施旅行签证禁令。一位内阁大臣表示，该非洲国家拒绝接收被拒庇护申请者。
-* Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.
-* 调查人员报告称，丹麦喜剧演员拉斯穆斯·沃尔布里奇（Rasmus Wallbridge）被朋友骗以为自己是在拍电影，从而被迫参与其中。
-* Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.
-* 居住在波士顿的地震学家陈有林的拥趸敦促特朗普总统在下周与习近平会晤时向其施压，要求释放陈有林。
-* For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.
-* 几十年来，她一直不愿谈论自己在纳粹集中营的苦难经历。后来，她决定分享自己的故事。
-* In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.
-* 南非法学家纳维·皮莱在获奖感言中表示，美国与俄罗斯一样，正在攻击旨在惩罚暴行肇事者的机构。
-* At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.
-* 随着乌克兰战争日益蔓延至欧洲水域，至少有40名平民丧生，危及商船海员的安全，并对西方军事联盟构成考验。
+* The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.
+* 克里姆林宫和特朗普总统还宣布了乌克兰的临时节日停火以及大规模囚犯交换的细节。乌克兰总统弗拉基米尔·泽连斯基表示，他支持暂停战斗。
+* The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.
+* 这次不同寻常的破坏性袭击引发了人们对俄罗斯采取新战术打击乌克兰的质疑。
+* The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.
+* 该计划似乎遇到了障碍，古巴领导人怀疑美国是否会实施其入侵的威胁。
+* The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.
+* 加拿大和安大略省政府将向Stellantis提供数亿美元，以便在未来三年内让一家工厂及其工人处于闲置状态。
+* The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.
+* 国防部长表示，他将恢复军队对西岸极端主义定居者实施行政拘留的权力。
+* In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.
+* 在被解职后的首次采访之一中，奥列克桑德·瑟尔斯基将军警告称，盟国在使自身的防御体系现代化方面做得不够。
+* Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.
+* 纳伦德拉·莫迪总理的目标是努力缓和印度与两个主要西方盟国有时动荡的关系。
+* The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.
+* 该裁决结束了家庭佣工埃丝特·万贾·穆索尼（Esther Wanja Muthoni）的苦难，她因未婚先孕而被判处100下鞭刑。
+* The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.
+* 特朗普政府已停止进口石油近一年，加剧了人道主义危机。
+* Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.
+* 费尔南多·塞里梅多曾在海湖庄园受到盛情款待，并助长了拉丁美洲的右翼转向。如今，他被指控指使他人谋杀其前女友。
 
 ## New York Times United States News
 * American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.
-* 美国麻将有其独特的牌和规则，已经盖过了传统的中国麻将。这种竞争激化了愤怒情绪和文化误解。
-* Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.
-* 参议员兰德·保罗（Rand Paul）似乎加剧了他与安东尼·S·福奇（Anthony S. Fauci）博士长达数年的争端，他公布了福奇博士与一名助手之间往来的数百页电子邮件和短信。
-* For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.
-* 在过去30年的大部分时间里，本雅明·内塔尼亚胡一直是以色列在美国首都的形象代表，他甜言蜜语地游说官员，也对他们指手画脚。到最后，人们对他几乎不再抱有好感。
-* The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.
-* 希望成为联合国秘书长的世界核查机构负责人拉斐尔·格罗西表示，2025年的袭击使伊朗的核计划受到挫折，但此后的数月战争并未造成影响。
-* The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.
-* 这位前总统一屁股坐进了Acela列车，却发现他的邻座是《纽约时报》的白宫记者。
-* He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.
-* 检察官表示，他上个月因涉嫌持有未成年人的35毫米胶片底片和其他材料而被起诉。
-* A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.
-* 一项国防政策法案将禁止进出口银行向总统、其子女和一些内阁成员有投资的公司提供贷款。
-* Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.
-* 参议院领导人计划于周五对一项为政府提供资金直至3月的法案进行表决，但有关国防、农业和情报事务的主要立法仍处于搁置状态。
-* Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.
-* 许多人表示希望，加迪·艾森科特（Gadi Eisenkot）当选总理将使以色列有机会修复其与国际社会日益恶化的关系。
-* The scrutiny of Nvidia and the Trump administration by Republicans marks a break in the party.
-* 共和党对英伟达和特朗普政府的严密审查标志着该党内部的分裂。
+* 美国麻将有其独特的牌和规则，已经盖过了传统的中国麻将。这种竞争加剧了愤怒和文化误解。
+* Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.
+* 周五，威斯康星州一家伊斯兰中心发生枪击事件，另有一人受伤。官员表示，枪手也被击毙。
+* The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.
+* 由共和党起草的该条款将赋予白宫在人工智能时代制定知识产权法规的权力，这引起了民主党的担忧。
+* 
+* 
+* The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.
+* 据称，这名来自威斯康星州小镇埃杰顿的19岁男子在袭击时身穿饰有纳粹卍字标志的战术装备，这让认识他的人感到震惊。
+* In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.
+* 1996年，首席华盛顿记者彼得·贝克开始报道白宫新闻，本雅明·内塔尼亚胡开始了他的第一任以色列总理任期。自那时起，内塔尼亚胡先生一直在试图说服美国总统对伊朗采取军事行动。直到特朗普总统的第二个任期，他才成功。
+* The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.
+* 周五在密尔沃基发生的枪击事件遵循了袭击者在网上发布袭击信息的模式。对于那些想在公共场合杀人的人来说，有些人已经成为了偶像。
+* 
+* 
+* 
+* 
+* “I hope that this is not something that people think this is entertainment,” said Milwaukee’s police chief. “This is not a game.”
+* “我希望人们不要认为这是娱乐，”密尔沃基警察局长说道。“这不是游戏。”
 
 ## New York Times Asia News
+* Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.
+* 纳伦德拉·莫迪总理的目标是努力缓和印度与两个主要西方盟国有时动荡的关系。
+* A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.
+* 一位研究人员表示，他攻破了六个国家的边境管制系统，访问了埃马纽埃尔·马克龙、纳伦德拉·莫迪、哈里王子、比尔·盖茨等人的旅行证件。
+* Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.
+* 在性手枪乐队（Sex Pistols）震撼英国的五十年后，来自巴西到中国的音乐人讲述了他们如何以自己的方式盗版、改编和重塑朋克。
+* The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.
+* 日本动物园的工作人员表示，这只讨人喜爱的猕猴一直患有寄生虫感染。它年仅16个月。
+* There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.
+* 尽管印度与英国达成了全面的贸易协议，但在这个全球最大的威士忌市场之一，围绕烈酒关税的争端仍顽固存在。
+* As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.
+* 值此中国国家主席习近平前往迈阿密与特朗普总统会晤之际，北京正在避免与华盛顿发生冲突，同时为未来增强实力。
+* Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.
+* 安东尼·阿尔巴尼斯总理表示，在一波攻击之后，他将于下周在二十国集团会议上向人工智能领域的领导者提出关切。
 * It’s an unusual dance that only happens once a year or so, meteorologists said. One of them, Tropical Cyclone Kaani, is threatening the Maldives.
 * 气象学家表示，这是一种罕见的现象，大约一年才会发生一次。其中一个热带气旋“卡尼”正在威胁马尔代夫。
 * Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.
-* 自周六以来，在钦奈市附近进行的搜寻行动引起了人们的警惕、好奇和大规模的行动，以寻找这只大型猫科动物。
+* 自周六以来，在钦奈市附近进行的搜寻行动引起了人们的警惕、好奇和一场大规模的行动，以寻找这只大型猫科动物。
 * New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a modification of the switches is underway.
 * 新西兰航空安全主管部门提到2024年的一架航班，该航班的灭火开关可能自行松开，导致发动机关机。空客表示，目前正在对开关进行改进。
-* ​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.
-* ​罢免赵喜德的呼声凸显了韩国的政治极化。宪法法院对他的命运拥有最终决定权。
-* Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.
-* 波士顿地震学家陈玉林的支持者敦促特朗普总统在下周与习近平会晤时向他施压，要求释放陈玉林。
-* Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.
-* 本田正启用一位年轻工程师来领导其扭亏为盈的努力，不过分析师警告称，即将离任的首席执行官可能仍会在幕后掌控大局。
-* Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.
-* 《北海道新闻》的驻外记者今井悠介于10月被捕，并被指控从事间谍活动，但他对此予以否认。
-* Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.
-* 国务卿马可·卢比奥表示，国务院和国家安全委员会的优先事项与负责促进商业的商务部不同。
-* It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.
-* 随着通货膨胀影响到蛋糕、旅游甚至圣诞老人的红色套装，圣诞节开始显得有些寒酸。
-* Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.
-* 批评人士警告称，这项保护主义法案现已提交参议院审议，可能会削弱美国汽车制造商在国际上的竞争力。
 
