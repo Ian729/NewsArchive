@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
+* A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.
+* 政府宣布，一项新制度旨在帮助人们快速找到急救服务。但新规距生效还有几个月的时间。
+* Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.
+* 在5.4级地震袭击偏远的甘肃省并摧毁数千栋房屋后，救援人员在冰天雪地的恶劣条件下艰难开展救援工作。
+* The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.
+* 以色列新任总理仍承诺要阻止伊朗拥有核武器。但分析人士表示，他已释放出愿意通过外交而非仅靠武力解决问题的信号。
+* Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.
+* 官员表示，一氧化碳浓度过高，导致救援人员无法接近被爆炸困在井下的工人。
+* Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.
+* 尽管失业问题使南非年轻人的未来蒙上阴影，但他们仍在坚持一项有着数百年历史的传统，将自己的社区和历史紧密联系在一起。
+* As China bites into European industry, Brussels is racing to keep the continent in business.
+* 随着中国对欧洲工业的蚕食，布鲁塞尔正在争分夺秒地努力维持欧洲大陆的商业活力。
+* Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.
+* 加迪·艾森科特总理迅速采取行动，兑现一项最重要的竞选承诺。调查将部分审查本雅明·内塔尼亚胡在任期间的行为。
+* China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.
+* 尽管该地区的贸易逆差已高达每天10亿美元，但中国国家主席习近平仍将欧洲的贸易抱怨轻描淡写为暂时性困难。
 * Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.
 * 俄罗斯从乌克兰窃取了数十亿美元。为了收回其中一小部分，并表明一个重要立场，乌克兰人在世界之巅设下了一个陷阱。
 * The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.
 * 新任总理誓言要弥合该国的内部分裂，但一夜之间就有数千人走上街头谴责他的政府。
-* But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.
-* 但调查人员尚未弄清是什么原因导致了爆炸物储存场的爆炸或军用车辆厂的火灾。
-* Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.
-* 目睹这场致命爆炸的塞尔维亚人找不到足够的 superlatives 来形容它。“十场雷暴”，有人这样形容。
-* Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.
-* 15岁的Chaya Dadon在澳大利亚的恐怖袭击中，冒着枪林弹雨跑去营救年幼的孩子。她仍在消化这些经历。
-* Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.
-* 教宗周日宣布，罗纳德·A·希克斯大主教将成为利奥任命的首批七位枢机主教之一。
-* Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.
-* 许多人呼吁，在发生致命的群体枪击事件后，国家应更加团结。这些努力仍然任重而道远。
-* Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.
-* 加拿大总理马克·卡尼表示，这份“历史性”贸易协定将降低或取消95%的相互贸易关税。
-* Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.
-* 前总理本雅明·内塔尼亚胡的支持者在特拉维夫与警方发生冲突，并高呼反阿拉伯口号。还有数千人集会支持新政府。
-* Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.
-* 亿万富豪亚历杭德罗·贝当古（Alejandro Betancourt）通过与委内瑞拉政府合作赚取了财富，随后又密谋反对该政府。如今，他的交易让美国得以获取委内瑞拉的财富。
 
 ## New York Times United States News
-* Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.
-* 多位穆斯林领袖表示，他们认为反穆斯林言论与周五发生在密尔沃基清真寺的袭击事件之间存在关联，该袭击导致一名志愿保安丧生。
-* The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.
-* 枪击事件于周日晚间发生在印第安纳州布卢明顿的大学购物中心。警方表示，枪手已逃离现场，目前正在追捕中。
-* Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.
-* 米尔登夫人曾是总统的律师，她指控特朗普的长期盟友理查德·格雷内尔挪用了本应用于肯尼迪中心的数百万美元。
-* Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.
-* 自2023年以来一直担任众议院议长的路易斯安那州共和党人迈克·约翰逊（Mike Johnson）周日对是否将第六个任期任满一事仍未表态。
-* The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.
-* 总统候选人提名大会将于 2028 年 8 月 7 日至 10 日在关键的摇摆州宾夕法尼亚州举行。
-* Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.
-* 教宗方济各于周日任命罗纳德·A·希克斯大主教为枢机主教，纽约过去10位领导人中有8位都曾获得过此项晋升。
-* As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.
-* 值此特朗普总统再次与习近平会晤，试图遏制中国核武库增长之际，有新的证据表明，中国正在加速核武器的扩充。
-* Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.
-* 尼蒂亚·拉曼于周日就职，为该国第二大城市开启了新一代领导层。
-* A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.
-* 全国各地针对伊斯兰机构的威胁和袭击激增，导致穆斯林领袖不得不仓促采取代价高昂的安全措施，或者依靠志愿守卫。
-* A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.
-* 一位曾协助创办《托马斯指南》（Thomas Guides）的男子在内华达山脉失踪。《托马斯指南》是几代加州驾驶员的必备工具。近一个世纪后，侦探们辨认出了他的遗骸。
+* Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.
+* 今年秋天，洋葱奶油浓汤罐头从商店货架上消失了，因为该公司在9月份停产了这款产品，购物者最近才开始注意到这一变化。
+* The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.
+* 特朗普政府大幅削减了众多大学的研究经费。但还有一些大学正在大笔吸纳与总统优先事项相关的研究经费。
+* The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.
+* 预计首席执行官黄仁勋不会参加此次庆祝活动，届时将有国家元首和其他科技公司高管出席。
+* The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.
+* 这些初步协议尚待敲定，其中包括降低美国出口产品的关税，以及加强美国在亚洲的影响力。
+* Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.
+* 西方联盟的分歧很少像在特朗普总统主持的二十国集团峰会上那样如此鲜明地显露出来。
+* The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.
+* 警方表示，在托伦斯一栋房屋后面的小巷里，一辆引擎仍在运转的卡车被弃置，未知的遗骸就在车内被发现。
+* She’s leaving the Senate just as Democrats claim a big majority.
+* 就在民主党宣称获得压倒性多数席位之际，她即将离开参议院。
+* The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.
+* 这位第一夫人表示，她正在与联合国核监督机构总干事拉斐尔·格罗西联手合作，而此时此刻，这两位公众人物的国际知名度都在不断提升。
+* Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.
+* 副总统JD·万斯向高管们发出了关于社会主义的警告，而国务卿马可·鲁比奥的办公室则发布了一段似乎暗示其雄心的视频。
+* The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.
+* 今年早些时候，这座闪闪发光的特朗普总统雕像被放置在他位于多拉尔的高尔夫俱乐部的入口处。
 
 ## New York Times Asia News
-* Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.
-* 一些金属的价格在中国飙升至其价格的100多倍，供应中断可能会威胁到英伟达先进芯片的生产。
-* The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.
-* 这只动物今年早些时候也曾从动物园的围栏中逃脱，并躲过了动用无人机、大象和警犬的大规模搜捕行动。
-* Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.
-* 教宗于周日宣布，罗纳德·A·希克斯大主教将成为利奥任命的首批七位枢机主教之一。
-* Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.
-* 俄罗斯从乌克兰窃取了数十亿美元。为了收回其中一小部分，并彰显立场，乌克兰人在世界之巅设下陷阱。
-* Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.
-* 15岁的Chaya Dadon在澳大利亚的恐怖袭击中，冒着枪林弹雨跑去营救年幼的孩子。她仍在消化这些经历。
-* Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.
-* 许多人呼吁该国在发生致命的群体枪击事件后更加团结。这些努力仍然任重道远。
-* The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.
-* 比利时国王于周六下午接受了巴特·德·韦弗的辞呈，使该国陷入政治动荡。
-* New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.
-* 出于对中国的担忧，美国出台新的芯片限制措施和关税，给东南亚带来压力。墨西哥希望从中获益。
-* The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?
-* 与伊朗的战争刺激了对电动汽车、太阳能电池板和其他技术的投资，这些技术使人们免受高昂的油气价格影响。但是，如果燃料价格下跌，这种情况还会继续吗？
-* Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.
-* 纳伦德拉·莫迪总理的目标是努力缓和印度与两个主要西方盟国有时动荡的关系。
+* A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.
+* 政府宣布，一项新制度旨在帮助人们快速找到急救服务。但新规距生效还有数月时间。
+* Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.
+* 非法毒品制造商无法获得生产致命毒品所需的一些成分，于是想出了一个解决办法：自己制造这些成分。
+* The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.
+* 政府补贴效果的减弱正揭示着该国国内经济问题的严重性。
+* The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.
+* 汽车制造商的目标是通过制造成本更低的电池，在全球向电动汽车转型的浪潮中得以生存。但他们仍然依赖中国供应商。
+* Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.
+* 高市早苗首相希望强调她计划在未来五年内将日本的军费开支增加约50%。
+* Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.
+* 越南官员一直在努力争取达成一项贸易协议，以保持越南相对于东南亚其他制造业中心的优势。
+* Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.
+* 官员表示，一氧化碳浓度过高，导致救援人员无法抵达爆炸后被困在地下的工人。
+* China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.
+* 中国在生产先进计算机芯片方面举步维艰，其原因可能在于一切都依赖于国内生产，而美国芯片制造商则依靠全球供应链。
+* China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.
+* 尽管该地区的贸易逆差已高达每天10亿美元，但中国国家主席习近平仍将欧洲的贸易抱怨轻描淡写为暂时性困难。
+* Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.
+* 在5.4级地震袭击偏远的甘肃省并摧毁数千栋房屋后，救援人员在冰天雪地的恶劣条件下艰难开展救援工作。
 
