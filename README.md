@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
-* Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.
-* 作为主要天然气生产国，该国正遭受严重的能源短缺，战争加剧了数十年来政策失误和投资不足的影响。
-* Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.
-* 加迪·艾森科特总理将周二在耶路撒冷发生的暴力事件归咎于“恶毒的煽动”。他的前任本雅明·内塔尼亚胡花了数周时间妖魔化阿拉伯人领导的政党。
-* A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.
-* 在卡拉富尔（Carrefour）开展的大规模反黑帮攻势未能保护该地五十万平民，其中许多人冒着生命危险试图逃离。
-* The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.
-* 佛罗里达峰会彰显了特朗普总统与强人之间的关系，以及多边主义作用的式微。
-* The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.
-* 极右翼的德国另类选择党（AfD）长期以来一直指责主流媒体存在偏见。该党周三投票决定取消与公共广播机构的合同，这是其在一个德国州赢得执政权以来的第一项重大举措。
-* An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.
-* 针对黑帮的攻势使萨尔瓦多总统在一些人眼中成为英雄，但也迫使至少1.6万人背井离乡。
-* The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.
-* 以色列军方表示，他们无意中向联合国设施发射了一枚炮弹。以色列新任总理加迪·艾森科特表示遗憾，并下令展开调查。
-* The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.
-* 在被批评对俄罗斯过于软弱之后，这两位美国特使正力图在和平谈判中取得成果。
-* Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.
-* 英国首相安迪·伯纳姆（Andy Burnham）表示，所有英国家庭每年将支付约192美元，以帮助保护这家广播公司，该公司一直依赖于电视用户的费用。
-* More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.
-* 半个多世纪的中央计划经济使古巴的农业部门变得脆弱不堪。美国的制裁，以及现在的石油封锁，已使粮食产量降至战时水平。
+* India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.
+* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骨从英国运回。他们的葬礼生动地展现了团结。
+* Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.
+* 总理塞巴斯蒂安·勒科尔尼于周五躲过了数次不信任投票，确保了预算案的通过。下一次考验将在周六到来，届时将有更多抗议活动计划举行。
+* Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.
+* 尽管该武装组织正处于一代人以来的最弱势地位，但随着政府采取更强硬的立场，其武装力量和支持者仍使首都贝鲁特陷入瘫痪。
+* A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.
+* 两年前，智利发生了一场森林大火，造成138人丧生。调查人员发现，这场大火实际上是那些以灭火为职责的人放的。
+* A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.
+* 在与俄罗斯的紧张局势日益加剧之际，一项新法律旨在加强盟国认为效力不彰的情报部门。批评人士称，该法案践踏了公民自由。
+* The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.
+* 英国首相计划更换立法机构，这将突然终结其前任的朋友和同事所享有的终身贵族爵位。
+* Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.
+* 西方官员预测，“混合”攻击将在2027年升级，尤其是随着人工智能的日益成熟。以下是您需要了解的信息。
+* Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.
+* 莉迪亚·卡乔为自己的案件奔走数十年，终于看到一名前州长被定罪并判处监禁，这是墨西哥打击有罪不罚现象的罕见胜利。
+* It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.
+* 目前尚不清楚此举是否会导致德国“另类选择党”被取缔，该党在选举中取得的成功已令德国政坛为之一震。
+* France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.
+* 法国《民法典》从未明确规定配偶有义务与对方发生性关系，但法国法院经常这样解释。
 
 ## New York Times United States News
-* Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop.
-* 检察官表示，这名男子在试图逃离交通拦截时，用汽车的侧视镜撞击了一名警官。
-* The suit suggested that the Trump administration would try to prevent changes to immigration enforcement as Democrats take power in Texas.
-* 该诉讼表明，随着民主党人在德克萨斯州掌权，特朗普政府将试图阻止对移民执法工作的变更。
-* Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.
-* 在各州和华盛顿新近掌权的民主党人誓言要让特朗普政府对其所称的联邦执法人员的滥用职权行为负责。
-* The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.
-* 即将卸任的众议院议长任期内以运作失灵、分歧和国会权力让渡为标志，他一直主持着众议院的混乱局面，直到最后惨淡收场。
-* On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.
-* 周二，明尼苏达州检察官以两项二级谋杀罪对边境巡逻队探员Jesus Ochoa提起公诉。此案发生之际，正值特朗普政府努力限制对联邦探员的调查。我们的记者德夫林·巴雷特将为您解读。
-* The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.
-* 大法官们正在分别审议州和地方对AR-15型步枪的禁令是否与第二修正案相冲突。
-* The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.
-* 该案可能成为一项重大考验，检验总统是否能免于对其在任期间所采取的行动承担责任。
-* Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.
-* 戴安·雷姆（Diane Rehm）是美国国家公共电台（NPR）的前脱口秀主持人，她仍然在做普拉提，参加晚宴，同时还在讨论她使用医疗协助自杀的计划。
-* As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.
-* 随着保守派人士齐聚年度盛会AmericaFest，一些人开始质疑该团体是否符合新的政治现实。
-* Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.
-* 北京方面的声明赞扬了两国领导人之间的关系，但未提及人工智能或芯片销售。白宫尚未发布自己的晚宴纪要。
+* Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.
+* 兰迪·维列加斯（Randy Villegas）在加州一个长期由共和党人占据的选区竞选国会议员，并以36个百分点的优势获胜。他对于哪些因素发挥了作用有一些看法。
+* In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.
+* 在Olivia Kim Quinn被枪击的事件中，人们很快形成了一致意见，认为边境巡逻队警官负有责任。但令人震惊的视频改变了一些人的看法。
+* Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.
+* 没有什么比特朗普总统决心击败对其日益增多的宠爱建筑项目所面临的法律挑战更能鲜明地彰显他的亲力亲为态度了。
+* Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.
+* 乔·萨尔瓦蒂（Joe Salvati）去世，享年94岁。由于联邦调查局探员对其案件的处理方式，他获得了2900万美元的赔偿。
+* Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.
+* 法院的担忧如此之大，以至于迫使检察官限制提问，并聘请了自己的外部律师。
+* The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.
+* 达拉斯独行侠队与达拉斯市政府达成了一项意想不到的协议，将球队留在市中心。但经济学家和一些市政府领导人对该提案表示担忧。
+* State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.
+* 各州政府已经深刻地认识到，为州议会大厦选错针叶树可能会招致嘲笑。密歇根州谨慎地审查其选择。
+* The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.
+* 能源部在法庭文件中表示，削减资金是因为这些资金将拨给未投票支持特朗普总统的州。这些拨款总额超过70亿美元。
+* More than 4,400 Somalis without green cards could be forced to leave the country.
+* 4400多名没有绿卡的索马里人可能被迫离开美国。
+* The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.
+* 警方表示，在一桩明显的路怒事件中，一名休班的联邦探员向一名女性驾驶员开枪，而该女性驾驶的车辆与过去多起冲突事件的报警记录有关。枪击事件的调查仍在进行中。
 
 ## New York Times Asia News
-* Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.
-* 随着两大政治家族之间的争斗加剧，有望成为该国下一任总统的萨拉·杜特尔特正面临终身禁政的风险。
-* A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.
-* 日本同性婚姻不合法，但日本一家法院下令一个城市登记一对来自法国的同性伴侣。该案是关于婚姻平权更广泛辩论的一部分。
-* A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.
-* 一名在海外被捕的人预计将被引渡，以接受对该灾难中29名矿工死亡的指控，这是该国历史上最严重的灾难之一。
-* Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.
-* 本土开发的人工智能代理是韩国多年来为与美国和中国等行业领导者竞争而作出的最新努力。
-* A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.
-* 政府宣布，一项新制度旨在帮助人们快速找到急救服务。但新规距生效还有数月时间。
-* Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.
-* 非法制药商无法获得生产致命毒品所需的一些成分，于是想出了一个解决办法：自己生产这些成分。
-* The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.
-* 政府补贴效果的减弱正揭示着该国国内经济问题的严重性。
-* The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.
-* 汽车制造商的目标是通过制造成本更低的电池，在全球向电动汽车转型的浪潮中得以生存。但他们仍然依赖中国供应商。
-* Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.
-* 高市早苗首相希望强调她计划在未来五年内将日本的军费开支增加约50%。
-* Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.
-* 越南官员一直在努力争取达成一项贸易协议，以保持越南相对于东南亚其他制造业中心的优势。
+* India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.
+* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骸从英国运回。他们的葬礼生动地展现了团结。
+* During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.
+* 在与韩国总统会晤期间，特朗普先生威胁称，如果韩国不增加国防开支，美国将撤军。
+* Our reporting revealed a company that has overstated its achievements and sidestepped rules.
+* 我们的报道揭示了一家夸大其成就并规避规则的公司。
+* Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.
+* 政府文件和其他记录显示，一家声称能够解决地球物种灭绝危机的初创公司Colossal Biosciences是如何绕过监管的。
+* Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.
+* 首相高市早苗表示，政府将增加54%的支出，这是应对北京日益增强的军事实力的一部分努力。
+* More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.
+* 这场致命灾难发生已有一年多，当局几乎没有给出任何解释。但最终调查结果可能很快就会公布。
+* The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.
+* 皇家委员会对澳大利亚最严重的恐怖袭击进行的调查所出具的详尽最终报告详细阐述了反犹太主义的普遍性，但表示不存在情报失误。
+* Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.
+* 尼泊尔外交部长原计划访问以色列，然后前往叙利亚，遇害的尼泊尔人曾是联合国维和部队的成员。
+* The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.
+* 该法案将至少在2042年之前禁止中国企业的汽车进入美国，以期保护美国本土汽车制造商。
+* Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.
+* 杜特尔特女士是权势政治家族的后代，在菲律宾参议员判定她积累了无法解释的财富后，她被免职。
 
