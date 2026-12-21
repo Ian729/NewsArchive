@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
+* An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.
+* 对多年公共支出的分析揭示了将领们是如何不惜一切代价建立起能够确保其生存的军火库的。普通伊朗人为此付出了代价。
+* The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.
+* 亿万富翁贾马尔丁·帕沙耶夫利用自己的船只帮助莫斯科从国外获取武器和技术，为对乌克兰的战争提供关键物资。
+* Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”
+* 该国新任强硬派国防部长阿维格多·利伯曼（Avigdor Liberman）表示，如果该武装组织未能在该期限内解除武装，以色列将“采取一切可用的手段”来使其解除武装。
+* New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
+* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上普遍的投诉。
+* The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.
+* 我们的报道发现，武装部队已经建立了一个自给自足的体系，使他们能够补充军备，并在美以战争中立于不败之地。
+* Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.
+* 法官裁定，邀请男子性侵自己昏迷妻子的菲利普·杨（Philip Young）将被判处至少24年监禁。该案与法国的Gisèle Pelicot案如出一辙。
+* Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.
+* 新任警察部长亚伊尔·戈兰的办公室表示，他正面临“可信的”暗杀威胁。本雅明·内塔尼亚胡呼吁举行反对以色列新政府的示威活动，这些示威活动已演变为暴力事件。
+* In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.
+* 在《纽约时报》查阅的一份文件中，美国大使馆要求欧盟解释其如何打击移民。
 * A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.
 * 《纽约时报》的调查发现，尼泊尔拒绝援助多日，而中国在洪水造成数千人死亡之前，未对索取信息的要求作出回应。
-* Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.
-* 反对加迪·艾森科特新政府的右翼活动人士与警方发生冲突。自失去政权以来，本雅明·内塔尼亚胡一直敦促支持者走上街头。
-* The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.
-* 在伊朗支持的民兵组织的支持者持续数周的抗议活动中，首都贝鲁特举行了一场规模最大的示威活动。
-* Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.
-* 在印度数十年来最致命的矿井爆炸事故发生后，仍有许多工人下落不明。矿工们告诉《纽约时报》，他们曾就危险的工作条件向老板提出过警告。
-* A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.
-* 一名尼日利亚裔男子为留在南非而进行的斗争，揭示了被一些人称为神秘而低效的制度如何助长了对移民的反弹。
-* At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.
-* 警方表示，在一次包括投掷石块的混战中，至少有45人被捕，数十名警员受伤。前总理本雅明·内塔尼亚胡曾呼吁举行这次集会。
-* The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.
-* 欧洲最大TNT炸药生产商之一发生神秘灾难，造成至少16人死亡，1700多人受伤。
-* The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.
-* 波兰当局表示，波兰战争纪念碑上突然出现挑衅性涂鸦是俄罗斯企图在波兰和乌克兰之间挑拨离间。
-* India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.
-* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骸从英国运回。他们的葬礼生动地展现了团结。
-* Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.
-* 总理塞巴斯蒂安·勒科尔尼于周五躲过了数次不信任投票，确保了预算案的通过。周六，数千人走上街头抗议，现场有大批警察执勤。
+* Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.
+* 摧毁这座将俄罗斯与被占领的克里米亚半岛连接起来的唯一桥梁，长期以来一直是乌克兰的主要目标之一。
 
 ## New York Times United States News
-* The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.
-* 《国防授权法案》陷入僵局，有可能终结国会两党在这一年度法案上长达60余年的合作。
-* The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.
-* 当局表示，该男子谎称自己被一名黑人刺伤，是为了向父母隐瞒自己未从阿拉巴马大学毕业的事实。
-* The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.
-* 尽管其他官员将苏丹描述为“最严重的战斗和暴力”之地，但特朗普政府仍终止了对来自该国的移民的遣返保护。这是惯常做法的一部分。
-* As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.
-* 随着SNAP（补充营养援助计划）福利缩水，Mario Berlanga为那些不再负担得起杂货的顾客和员工垫付了费用。现在，他也开始入不敷出了。
-* Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.
-* 忠于特朗普总统的共和党人保住了加利福尼亚州亨廷顿海滩市议会的控制权，该市长期以来一直是这个自由派占多数的州中的一个保守派飞地。他们意识到周围民主党席卷式地大获全胜，因此承诺以更加和谐的方式进行治理。
-* A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.
-* 这段为圣诞节做精神准备的时期催生了一个价值26亿美元的产业，日历上列出了各种各样的玩具以及更多其他东西。
-* Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.
-* 在整个南方地区，黑人选民的投票人数创下历史新高，推动民主党在该保守派占主导地位的地区取得胜利。
-* At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.
-* 正值重大突破之际，美国国家癌症研究所却陷入了特朗普政府推动的科学经费大整顿的漩涡之中。
-* The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.
-* 参议院通过了该法案，为特朗普总统的签署铺平了道路，旨在遏制立法者所说的大学体育界的混乱。
-* Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.
-* 美国国务院认为，数千名经过严格筛查后获准进入美国的索马里人对该国构成威胁。
+* The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.
+* 这几名男子被指控篡改证据，以及在11月22日佛罗里达州立大学学生Carey Vinson（19岁）枪击案中提供虚假证据。
+* The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.
+* 这所学院于1970年成立，是一项雄心勃勃的自主学习实验，其大胆叛逆的精神在周五最后一名学生毕业时依然生机勃勃。
+* The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.
+* 这名男子的真名叫布拉登·E·彼得斯（Braden E. Peters），他于今年秋天首次被指控。现在，大陪审团就同一事件对他提起公诉。
+* A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.
+* 特别选举将于周二举行，将使用 2022 年绘制的选区地图。共和党议员本月为 2027 年选举重新划定了选区地图。
+* The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.
+* 这些规则是副总统JD·万斯的优先事项，将使用一项针对低收入工作父母的基金。这些规定还将剥夺父母为移民的美国儿童享受福利的权利。
+* Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”
+* 国防部长皮特·赫格塞斯的超男子气概的基督教信仰一直是其重振军队“战士精神”的运动的核心。
+* Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.
+* 艾米·克洛布查尔（Amy Klobuchar）今年秋天在明尼苏达州州长选举中获胜，从而获得了选择继任者的权力。她说，她选择了医生莫里森女士。
+* Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.
+* 法律专家表示，加州州长加文·纽瑟姆（Gavin Newsom）的战术失误使他减免加州所有死刑的计划陷入了困境。
+* Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.
+* 许多人将中期选举的惨败和共和党支持者群体发生的变化归咎于总统。现在，他们希望为该党制定新的方针。
+* An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.
+* 案件数量多得应接不暇。法律陷入僵局。从传统的打击犯罪方式转向。人们现在开始关注特朗普总统大规模驱逐行动的代价。
 
 ## New York Times Asia News
+* As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.
+* 作为《纽约时报》在革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这辈子也不算太糟。
+* Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.
+* 西北地区新疆有三人感染，其中一名79岁的老妇人死亡。
+* New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
+* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上广泛的投诉。
 * A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.
 * 《纽约时报》的调查发现，尼泊尔拒绝援助多日，而中国在洪水造成数千人死亡之前，未对索取信息的要求作出回应。
 * Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.
 * 在印度数十年来最致命的矿井爆炸事故发生后，仍有许多工人下落不明。矿工们告诉《纽约时报》，他们曾就危险的工作条件向老板提出过警告。
 * India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.
-* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骨从英国运回。他们的葬礼生动地展现了团结。
+* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骸从英国运回。他们的葬礼生动地展现了团结。
 * During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.
 * 在与韩国总统会晤期间，特朗普先生威胁称，如果韩国不增加国防开支，美国将撤军。
 * Our reporting revealed a company that has overstated its achievements and sidestepped rules.
 * 我们的报道揭示了一家夸大其成就并规避规则的公司。
 * Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.
-* 政府文件和其他记录显示，一家声称能够解决地球物种灭绝危机的初创公司Colossal Biosciences是如何规避监管的。
+* 政府文件和其他记录显示，一家声称能够解决地球物种灭绝危机的初创公司Colossal Biosciences是如何绕过监管的。
 * Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.
 * 首相高市早苗表示，政府将增加54%的支出，这是应对北京日益增强的军事实力的一部分努力。
-* More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.
-* 这场致命灾难发生已有一年多，但当局几乎没有给出任何解释。但最终调查结果可能很快就会公布。
-* The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.
-* 皇家委员会对澳大利亚最严重恐怖袭击的调查所产生的详尽最终报告详细阐述了反犹太主义的普遍性，但表示不存在情报失误。
-* Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.
-* 尼泊尔外交部长正计划访问以色列，然后访问叙利亚，遇害的尼泊尔人曾是联合国维和部队的成员。
 
