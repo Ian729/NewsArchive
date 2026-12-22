@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
-* An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.
-* 对多年公共支出的分析揭示了将领们是如何不惜一切代价建立起能够确保其生存的军火库的。普通伊朗人为此付出了代价。
-* The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.
-* 亿万富翁贾马尔丁·帕沙耶夫利用自己的船只帮助莫斯科从国外获取武器和技术，为对乌克兰的战争提供关键物资。
-* Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”
-* 该国新任强硬派国防部长阿维格多·利伯曼（Avigdor Liberman）表示，如果该武装组织未能在该期限内解除武装，以色列将“采取一切可用的手段”来使其解除武装。
+* “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
+* “我不知道他们为什么没有和我一起逃跑。”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
+* The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.
+* 新规还涵盖言论、罢工和其他活动，其出台是在由青年人领导的抗议活动对执政党的权力掌控提出挑战数月之后。
+* Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.
+* 北极熊不是冰岛的本土物种， sightings are rare。一个环保组织表示，这对北极熊可能随浮冰从格陵兰漂移至南方。
+* The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.
+* 弗拉基米尔·泽连斯基总统的家乡正在为一家工厂可能裁撤数千个工作岗位做好准备，这家工厂已成为俄罗斯经济战的目标。
+* Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.
+* 右翼领导人试图削弱法官、检察官和记者的权力，破坏了曾帮助哥斯达黎加成为拉丁美洲最稳定、最民主的国家之一的制衡机制。
+* Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.
+* 多丽丝·萨尔塞多（Doris Salcedo）的《碎片》（Fragmentos）由拉丁美洲最大叛军携带的武器制成。这件装置作品是为了纪念一项具有里程碑意义的和平协议。
+* The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.
+* 在造成200多人死亡的爆炸事件发生多年后，尽管持续的政治压力曾威胁要拖延调查，但这项决定仍得以做出。
+* Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
+* 官方正在调查该国西北部出现的三例中东呼吸综合征病例，其中一人死亡，另有两人感染。
 * New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
-* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上普遍的投诉。
-* The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.
-* 我们的报道发现，武装部队已经建立了一个自给自足的体系，使他们能够补充军备，并在美以战争中立于不败之地。
-* Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.
-* 法官裁定，邀请男子性侵自己昏迷妻子的菲利普·杨（Philip Young）将被判处至少24年监禁。该案与法国的Gisèle Pelicot案如出一辙。
-* Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.
-* 新任警察部长亚伊尔·戈兰的办公室表示，他正面临“可信的”暗杀威胁。本雅明·内塔尼亚胡呼吁举行反对以色列新政府的示威活动，这些示威活动已演变为暴力事件。
-* In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.
-* 在《纽约时报》查阅的一份文件中，美国大使馆要求欧盟解释其如何打击移民。
-* A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.
-* 《纽约时报》的调查发现，尼泊尔拒绝援助多日，而中国在洪水造成数千人死亡之前，未对索取信息的要求作出回应。
-* Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.
-* 摧毁这座将俄罗斯与被占领的克里米亚半岛连接起来的唯一桥梁，长期以来一直是乌克兰的主要目标之一。
+* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上广泛的投诉。
+* An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.
+* 对多年公共开支的分析揭示了将领们是如何不惜一切代价建立起能够确保其生存的武库的。普通伊朗人为此付出了代价。
 
 ## New York Times United States News
-* The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.
-* 这几名男子被指控篡改证据，以及在11月22日佛罗里达州立大学学生Carey Vinson（19岁）枪击案中提供虚假证据。
-* The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.
-* 这所学院于1970年成立，是一项雄心勃勃的自主学习实验，其大胆叛逆的精神在周五最后一名学生毕业时依然生机勃勃。
-* The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.
-* 这名男子的真名叫布拉登·E·彼得斯（Braden E. Peters），他于今年秋天首次被指控。现在，大陪审团就同一事件对他提起公诉。
-* A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.
-* 特别选举将于周二举行，将使用 2022 年绘制的选区地图。共和党议员本月为 2027 年选举重新划定了选区地图。
-* The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.
-* 这些规则是副总统JD·万斯的优先事项，将使用一项针对低收入工作父母的基金。这些规定还将剥夺父母为移民的美国儿童享受福利的权利。
-* Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”
-* 国防部长皮特·赫格塞斯的超男子气概的基督教信仰一直是其重振军队“战士精神”的运动的核心。
-* Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.
-* 艾米·克洛布查尔（Amy Klobuchar）今年秋天在明尼苏达州州长选举中获胜，从而获得了选择继任者的权力。她说，她选择了医生莫里森女士。
-* Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.
-* 法律专家表示，加州州长加文·纽瑟姆（Gavin Newsom）的战术失误使他减免加州所有死刑的计划陷入了困境。
-* Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.
-* 许多人将中期选举的惨败和共和党支持者群体发生的变化归咎于总统。现在，他们希望为该党制定新的方针。
-* An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.
-* 案件数量多得应接不暇。法律陷入僵局。从传统的打击犯罪方式转向。人们现在开始关注特朗普总统大规模驱逐行动的代价。
+* In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.
+* 在Renee Good和Alex Pretti遇害的城市，检察官正在备受关注的案件中测试移民执法人员豁免权的界限。
+* Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.
+* 一些专家担心，我们正走向“三重疫情”，即流感、呼吸道合胞病毒（RSV）和新冠肺炎同时流行，使美国医疗保健系统不堪重负。我们的健康记者Apoorva Mandavilli将对此进行阐述。
+* The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.
+* 这名女子名叫索菲亚·拉龙多·埃尔南德斯·梅希亚（Sofia Larrondo Hernandez Mejia），自11月21日与父亲一起前往加利福尼亚州参加洗礼仪式时被捕以来，一直被关押。
+* Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.
+* 民主党正在争论是否要利用新获得的权力来试图禁止党派操纵选区划分，还是利用这一权力来巩固自己的优势。而且，两党都想看看谁会先下手。
+* Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.
+* 奥斯汀的民主党众议员格雷格·卡萨尔（Greg Casar）指责该州机构推动可能为数据中心供电的项目。
+* Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.
+* 参议院军事委员会即将上任的民主党主席杰克·里德参议员表示，听证会将重点关注与伊朗的战争。
+* The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.
+* 此次在佛罗里达州海湖庄园的面对面会晤正值民主党人将于1月掌控国会，他们已表示希望削减美国对以色列的军事援助。
+* Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.
+* 11月，在缅因州东部地区一个大型季节性产业——节日花环制造公司工作的三名员工在呼吸道病毒爆发期间死亡。
+* At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.
+* 在科利奇斯泰申的圣诞老人仙境，五百万盏灯光闪烁，在 24 摄氏度的天气里飘落着雪花，四位圣诞老人煞费苦心地打扮得一模一样。
+* A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.
+* 第二次驱逐一批南美人的行动在厄瓜多尔被拖延了数小时，随后演变为乘客与警卫之间的暴力冲突。
 
 ## New York Times Asia News
+* The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.
+* 新规还涵盖言论、罢工和其他活动，其出台是在青年领导的抗议活动对执政党的权力控制提出挑战数月之后。
+* Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
+* 官员们正在调查该国西北部出现的3例中东呼吸综合征病例，其中1人死亡，另有2人感染。
+* Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
+* 等待特朗普总统批准的立法将使各国更难购买美国先进技术。
+* “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
+* “我不知道他们为什么没有和我一起逃跑，”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
+* A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.
+* 创纪录的厄尔尼诺现象和伊朗战争重创了印度农业中心马哈拉施特拉邦的农民，使许多人深陷债务和心理健康危机。
 * As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.
-* 作为《纽约时报》在革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这辈子也不算太糟。
-* Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.
-* 西北地区新疆有三人感染，其中一名79岁的老妇人死亡。
+* 作为《纽约时报》在革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这样的生活也算不错。
+* One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.
+* 一名患者已死亡，另有两例中东呼吸综合征病例得到报告，该病可导致重症肺炎。目前正在进行广泛的接触者追踪。
 * New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
 * 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上广泛的投诉。
 * A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.
 * 《纽约时报》的调查发现，尼泊尔拒绝援助多日，而中国在洪水造成数千人死亡之前，未对索取信息的要求作出回应。
 * Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.
 * 在印度数十年来最致命的矿井爆炸事故发生后，仍有许多工人下落不明。矿工们告诉《纽约时报》，他们曾就危险的工作条件向老板提出过警告。
-* India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.
-* 印度长期分裂的纳加人花了数年时间试图将祖先的遗骸从英国运回。他们的葬礼生动地展现了团结。
-* During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.
-* 在与韩国总统会晤期间，特朗普先生威胁称，如果韩国不增加国防开支，美国将撤军。
-* Our reporting revealed a company that has overstated its achievements and sidestepped rules.
-* 我们的报道揭示了一家夸大其成就并规避规则的公司。
-* Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.
-* 政府文件和其他记录显示，一家声称能够解决地球物种灭绝危机的初创公司Colossal Biosciences是如何绕过监管的。
-* Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.
-* 首相高市早苗表示，政府将增加54%的支出，这是应对北京日益增强的军事实力的一部分努力。
 
