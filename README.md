@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
+* The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.
+* 俄罗斯军事情报人员的出现表明，俄罗斯正将注意力转向扎波罗热。
+* For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.
+* 43年来，Julio César Cu Cámara一直潜入墨西哥首都的下水道系统。由于看不到接班人，他没有退休的打算。
+* The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.
+* 该国长期以来就是一个由各种宗教和族裔群体组成的多元社会。叙利亚内战加剧了这些群体之间的紧张关系。现在，叙利亚正努力重建社会。
+* With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”
+* 随着人口的迅速减少，保守派活动人士希望年轻人多生孩子，以“保护日本的传统文化”。
+* Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.
+* 加迪·艾森科特总理与特朗普总统的首次面对面会谈展示了一种有别于其前任本雅明·内塔尼亚胡的做法。
+* The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.
+* 抗议活动已进入第三周，正成为黎巴嫩政府日益棘手的难题。黎巴嫩政府正试图解除该武装组织的武装，同时又不引发国内冲突。
+* The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.
+* 这次袭击波及基辅和其他城市，造成多人死亡，并导致首都停电。
+* Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.
+* 2022年，在中情局在喀布尔击毙基地组织头目约一周后，马哈茂德·沙赫·哈比比在阿富汗失踪。阿富汗官员此前曾否认关押哈比比先生。
 * “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
 * “我不知道他们为什么没有和我一起逃跑。”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
-* The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.
-* 新规还涵盖言论、罢工和其他活动，其出台是在由青年人领导的抗议活动对执政党的权力掌控提出挑战数月之后。
-* Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.
-* 北极熊不是冰岛的本土物种， sightings are rare。一个环保组织表示，这对北极熊可能随浮冰从格陵兰漂移至南方。
-* The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.
-* 弗拉基米尔·泽连斯基总统的家乡正在为一家工厂可能裁撤数千个工作岗位做好准备，这家工厂已成为俄罗斯经济战的目标。
-* Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.
-* 右翼领导人试图削弱法官、检察官和记者的权力，破坏了曾帮助哥斯达黎加成为拉丁美洲最稳定、最民主的国家之一的制衡机制。
-* Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.
-* 多丽丝·萨尔塞多（Doris Salcedo）的《碎片》（Fragmentos）由拉丁美洲最大叛军携带的武器制成。这件装置作品是为了纪念一项具有里程碑意义的和平协议。
-* The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.
-* 在造成200多人死亡的爆炸事件发生多年后，尽管持续的政治压力曾威胁要拖延调查，但这项决定仍得以做出。
-* Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
-* 官方正在调查该国西北部出现的三例中东呼吸综合征病例，其中一人死亡，另有两人感染。
-* New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
-* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上广泛的投诉。
-* An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.
-* 对多年公共开支的分析揭示了将领们是如何不惜一切代价建立起能够确保其生存的武库的。普通伊朗人为此付出了代价。
+* The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.
+* 12月12日在贝尔格莱德附近发生的爆炸造成至少20人死亡，1700多人受伤。西方情报官员表示，这些爆炸事件似乎是莫斯科在欧洲开展的破坏行动的一部分。
 
 ## New York Times United States News
-* In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.
-* 在Renee Good和Alex Pretti遇害的城市，检察官正在备受关注的案件中测试移民执法人员豁免权的界限。
-* Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.
-* 一些专家担心，我们正走向“三重疫情”，即流感、呼吸道合胞病毒（RSV）和新冠肺炎同时流行，使美国医疗保健系统不堪重负。我们的健康记者Apoorva Mandavilli将对此进行阐述。
-* The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.
-* 这名女子名叫索菲亚·拉龙多·埃尔南德斯·梅希亚（Sofia Larrondo Hernandez Mejia），自11月21日与父亲一起前往加利福尼亚州参加洗礼仪式时被捕以来，一直被关押。
-* Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.
-* 民主党正在争论是否要利用新获得的权力来试图禁止党派操纵选区划分，还是利用这一权力来巩固自己的优势。而且，两党都想看看谁会先下手。
-* Greg Casar, a Democratic congressman in Austin, accused the state agency of pushing ahead with projects that could power data centers.
-* 奥斯汀的民主党众议员格雷格·卡萨尔（Greg Casar）指责该州机构推动可能为数据中心供电的项目。
-* Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.
-* 参议院军事委员会即将上任的民主党主席杰克·里德参议员表示，听证会将重点关注与伊朗的战争。
-* The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.
-* 此次在佛罗里达州海湖庄园的面对面会晤正值民主党人将于1月掌控国会，他们已表示希望削减美国对以色列的军事援助。
-* Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.
-* 11月，在缅因州东部地区一个大型季节性产业——节日花环制造公司工作的三名员工在呼吸道病毒爆发期间死亡。
-* At Santa’s Wonderland in College Station, five million lights twinkle, snow falls in 75-degree weather, and four Santas take great care to look like one.
-* 在科利奇斯泰申的圣诞老人仙境，五百万盏灯光闪烁，在 24 摄氏度的天气里飘落着雪花，四位圣诞老人煞费苦心地打扮得一模一样。
-* A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.
-* 第二次驱逐一批南美人的行动在厄瓜多尔被拖延了数小时，随后演变为乘客与警卫之间的暴力冲突。
+* A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.
+* 全球范围内针对政府机构和企业的网络攻击浪潮已被与Artex联系起来，这是一款最初为帮助防御者而构建的人工智能工具。
+* With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.
+* 随着民主党于1月3日掌权，总统在其最后两年内为最高行政职位和司法部门提名的人选将很难获得批准。
+* He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”
+* 他带头推动发布未出版的文本，认为这将使圣经学者能够“摆脱官方的解释”。
+* One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.
+* 美国推翻尼古拉斯·马杜罗一年后，委内瑞拉的政治未来正在华盛顿酝酿。特朗普总统将该国的民主派反对力量晾在一边，转而支持一位愿意满足其要求的未经选举产生的领导人。
+* The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.
+* 数据显示，该州最大的学区警察机构对使用武力有严格的规定，但警员并不总是遵守这些规定。
+* Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.
+* Charlie Rossi 一辈子都住在一栋以节日装饰闻名的房子里。现在，他面临着这座北加州城市将要拆除他家的可能性。
+* Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.
+* 雷神公司正在亚利桑那州加紧生产，这是五角大楼补充导弹库存计划的一部分。在工厂外面，几乎看不到军事繁荣城市的迹象。
+* The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.
+* 当地官员表示，这场风暴摧毁了约100至150栋房屋，还有一人仍处于危急状态。
+* Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.
+* Thao 女士被指控与一家回收公司达成腐败交易，以帮助她在 2022 年的市长选举中获胜。她面临最高95年监禁的刑罚。
+* Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.
+* 克林特·伊斯特伍德（Clint Eastwood）对所在海滨村庄的繁文缛节束缚商业发展感到厌倦，于是竞选加利福尼亚州卡梅尔市市长，并为商店向游客销售商品提供了便利。
 
 ## New York Times Asia News
+* As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”
+* 在战争即将结束时，他还是个少年，就为日本执行了七次飞行任务。后来，他写了一本回忆录，讲述了他与“毁灭的约会”。
+* News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.
+* 新闻媒体的报道再次引起人们对香港传媒大亨黎智英先生状况的关注，这位79岁的老人正根据香港的国家安全法服20年刑期。
+* Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.
+* 2022年，在中情局在喀布尔击毙基地组织领导人约一周后，马哈茂德·沙赫·哈比比在阿富汗失踪。阿富汗官员此前曾否认关押哈比比先生。
+* With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”
+* 随着人口的迅速减少，保守派活动人士希望年轻人多生孩子，以“传承日本的传统文化”。
 * The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.
-* 新规还涵盖言论、罢工和其他活动，其出台是在青年领导的抗议活动对执政党的权力控制提出挑战数月之后。
+* 新规还涵盖言论、罢工和其他活动，其出台是在青年主导的抗议活动挑战执政党的权力控制数月之后。
 * Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
-* 官员们正在调查该国西北部出现的3例中东呼吸综合征病例，其中1人死亡，另有2人感染。
+* 官方正在调查该国西北部出现的三例中东呼吸综合征病例，其中一人死亡，另有两人感染。
 * Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
-* 等待特朗普总统批准的立法将使各国更难购买美国先进技术。
+* 正在等待特朗普总统批准的立法将使各国更难购买美国先进技术。
 * “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
-* “我不知道他们为什么没有和我一起逃跑，”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
+* “我不知道他们为什么没有和我一起逃跑。”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
 * A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.
 * 创纪录的厄尔尼诺现象和伊朗战争重创了印度农业中心马哈拉施特拉邦的农民，使许多人深陷债务和心理健康危机。
 * As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.
-* 作为《纽约时报》在革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这样的生活也算不错。
-* One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.
-* 一名患者已死亡，另有两例中东呼吸综合征病例得到报告，该病可导致重症肺炎。目前正在进行广泛的接触者追踪。
-* New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.
-* 今年，印度的多项新规导致社交媒体平台上被屏蔽的帖子激增，引发了抗议、诉讼和网上广泛的投诉。
-* A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.
-* 《纽约时报》的调查发现，尼泊尔拒绝援助多日，而中国在洪水造成数千人死亡之前，未对索取信息的要求作出回应。
-* Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.
-* 在印度数十年来最致命的矿井爆炸事故发生后，仍有许多工人下落不明。矿工们告诉《纽约时报》，他们曾就危险的工作条件向老板提出过警告。
+* 作为《纽约时报》驻革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这样的生活也不算差。
 
