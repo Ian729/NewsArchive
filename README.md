@@ -2,68 +2,68 @@
 Auto RSS New York Times and Translate
 
 ## New York Times Global News
-* The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.
-* 俄罗斯军事情报人员的出现表明，俄罗斯正将注意力转向扎波罗热。
-* For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.
-* 43年来，Julio César Cu Cámara一直潜入墨西哥首都的下水道系统。由于看不到接班人，他没有退休的打算。
-* The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.
-* 该国长期以来就是一个由各种宗教和族裔群体组成的多元社会。叙利亚内战加剧了这些群体之间的紧张关系。现在，叙利亚正努力重建社会。
-* With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”
-* 随着人口的迅速减少，保守派活动人士希望年轻人多生孩子，以“保护日本的传统文化”。
-* Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.
-* 加迪·艾森科特总理与特朗普总统的首次面对面会谈展示了一种有别于其前任本雅明·内塔尼亚胡的做法。
-* The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.
-* 抗议活动已进入第三周，正成为黎巴嫩政府日益棘手的难题。黎巴嫩政府正试图解除该武装组织的武装，同时又不引发国内冲突。
-* The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.
-* 这次袭击波及基辅和其他城市，造成多人死亡，并导致首都停电。
-* Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.
-* 2022年，在中情局在喀布尔击毙基地组织头目约一周后，马哈茂德·沙赫·哈比比在阿富汗失踪。阿富汗官员此前曾否认关押哈比比先生。
-* “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
-* “我不知道他们为什么没有和我一起逃跑。”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
-* The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.
-* 12月12日在贝尔格莱德附近发生的爆炸造成至少20人死亡，1700多人受伤。西方情报官员表示，这些爆炸事件似乎是莫斯科在欧洲开展的破坏行动的一部分。
+* President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.
+* 亚历山大·斯图布总统表示，这似乎不是一次蓄意袭击。这并不是俄乌战争第一次波及其他国家。
+* On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.
+* 周六晚上，牧师 Guilherme Guimarães Peixoto 经常在舞池里翩翩起舞。周日早上，他站在讲台上。
+* Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.
+* 尽管债务负担沉重，但在特朗普政府的重压之下，日本承诺在未来五年内创纪录地增加支出。
+* Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.
+* 与亚美尼亚和摩尔多瓦一样，塞尔维亚正面临着其长期合作伙伴所构成威胁的棘手问题。
+* During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.
+* 在梵蒂冈圣诞节弥撒期间及之后，利奥十四世强调了战区儿童的困境，并就人工智能发出了警告。
+* Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.
+* 与纽约、巴黎或其他按节假日时间表运营的主要城市不同，伦敦会关闭整个公共交通网络。那些让这座城市运转的人仍然需要出行。
+* Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.
+* 在十多年前的地震之后，许多受到8月灾难影响的人已经重建了家园和生活。
+* The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.
+* 墨西哥政府在假期前夕将近1800辆汽车和50处房产挂牌出售。人们前来购买各种物品，从摩托车到写字楼，应有尽有。
+* The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.
+* 8月洪灾造成数千人死亡，辨认死者身份的艰巨任务仍在继续，许多人仍在等待失踪亲人的消息。
+* McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.
+* 麦凯恩食品（McCain Foods）是世界上最大的薯条制造商，该公司正深陷一场激烈的法律纠纷之中，这场纠纷是由一位想要退出家族企业的女儿提起的。
 
 ## New York Times United States News
-* A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.
-* 全球范围内针对政府机构和企业的网络攻击浪潮已被与Artex联系起来，这是一款最初为帮助防御者而构建的人工智能工具。
-* With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.
-* 随着民主党于1月3日掌权，总统在其最后两年内为最高行政职位和司法部门提名的人选将很难获得批准。
-* He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”
-* 他带头推动发布未出版的文本，认为这将使圣经学者能够“摆脱官方的解释”。
-* One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.
-* 美国推翻尼古拉斯·马杜罗一年后，委内瑞拉的政治未来正在华盛顿酝酿。特朗普总统将该国的民主派反对力量晾在一边，转而支持一位愿意满足其要求的未经选举产生的领导人。
-* The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.
-* 数据显示，该州最大的学区警察机构对使用武力有严格的规定，但警员并不总是遵守这些规定。
-* Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.
-* Charlie Rossi 一辈子都住在一栋以节日装饰闻名的房子里。现在，他面临着这座北加州城市将要拆除他家的可能性。
-* Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.
-* 雷神公司正在亚利桑那州加紧生产，这是五角大楼补充导弹库存计划的一部分。在工厂外面，几乎看不到军事繁荣城市的迹象。
-* The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.
-* 当地官员表示，这场风暴摧毁了约100至150栋房屋，还有一人仍处于危急状态。
-* Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.
-* Thao 女士被指控与一家回收公司达成腐败交易，以帮助她在 2022 年的市长选举中获胜。她面临最高95年监禁的刑罚。
-* Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.
-* 克林特·伊斯特伍德（Clint Eastwood）对所在海滨村庄的繁文缛节束缚商业发展感到厌倦，于是竞选加利福尼亚州卡梅尔市市长，并为商店向游客销售商品提供了便利。
+* President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.
+* 特朗普总统将他的圣诞节工作假期变成了佛罗里达州的“反节日”（Festivus），大吐苦水，抱怨自己没有得到应有的赞誉，并暗示他将在接下来的两年里奋力抗争。
+* After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.
+* 据专家和《纽约时报》的分析，在Nvidia丑闻之后，新的出口管制和对走私的管控应能将美国的领先优势延长近两个月。
+* Plus, a Charles Barkley preview.
+* 此外，还有查尔斯·巴克利的预告。
+* One shop manager said the hunt for the hugely popular squishy toys on her shelves was “unlike anything I’ve ever experienced.”
+* 一位商店经理表示，她店里那些大受欢迎的软乎乎玩具的抢购热潮“是我从未经历过的”。
+* He credited “remote viewing” with helping to uncover a hidden Soviet weapons facility in Siberia and identifying the kidnappers of Patty Hearst. He was 92.
+* 他认为“遥视”有助于发现西伯利亚一处隐蔽的苏联武器设施，并识别出绑架帕蒂·赫斯特（Patty Hearst）的绑匪。他享年92岁。
+* Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.
+* 这些州的居民表示，杂货税让他们感到痛心。如今，共和党和民主党都渴望在负担能力方面取得政策胜利，因此都准备取消这些税收。
+* The outage affected the 1, 2 and 3 trains over 80 blocks until early Friday morning. The problem was caused when power to the third rail went out.
+* 此次停电影响了1号、2号和3号线的80多个车站，直至周五清晨才恢复正常。该问题是由第三轨供电中断所致。
+* Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.
+* 被拘留者的律师表示，特朗普政府的做法使他们难以找到委托人，并将其案件提交法院。
+* President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.
+* 特朗普总统曾表示，这项两党共同提出的法案可能导致贸易战，但他周四对记者表示，他将签署该法案。
+* President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.
+* 特朗普总统试图驱逐数千名索马里难民，这反映出他如何试图将整个族群挡在美国境外，作为其激进移民政策大整顿的一部分。
 
 ## New York Times Asia News
-* As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”
-* 在战争即将结束时，他还是个少年，就为日本执行了七次飞行任务。后来，他写了一本回忆录，讲述了他与“毁灭的约会”。
-* News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.
-* 新闻媒体的报道再次引起人们对香港传媒大亨黎智英先生状况的关注，这位79岁的老人正根据香港的国家安全法服20年刑期。
-* Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.
-* 2022年，在中情局在喀布尔击毙基地组织领导人约一周后，马哈茂德·沙赫·哈比比在阿富汗失踪。阿富汗官员此前曾否认关押哈比比先生。
-* With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”
-* 随着人口的迅速减少，保守派活动人士希望年轻人多生孩子，以“传承日本的传统文化”。
-* The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.
-* 新规还涵盖言论、罢工和其他活动，其出台是在青年主导的抗议活动挑战执政党的权力控制数月之后。
-* Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
-* 官方正在调查该国西北部出现的三例中东呼吸综合征病例，其中一人死亡，另有两人感染。
-* Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
-* 正在等待特朗普总统批准的立法将使各国更难购买美国先进技术。
-* “I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.
-* “我不知道他们为什么没有和我一起逃跑。”穆娜·塔芒（Muna Tamang）说道。她是尼泊尔灾难性洪水中失去父母的数百名儿童之一。
-* A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.
-* 创纪录的厄尔尼诺现象和伊朗战争重创了印度农业中心马哈拉施特拉邦的农民，使许多人深陷债务和心理健康危机。
-* As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.
-* 作为《纽约时报》驻革命前中国的记者，哈莱特·阿本德（Hallett Abend）撰写了1000多篇报道。他还曾遭到殴打、轰炸，并卷入政变和革命。这样的生活也不算差。
+* Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.
+* 尽管债务负担沉重，但在特朗普政府的重压之下，日本承诺在未来五年内创纪录地增加支付额。
+* The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.
+* 8月洪灾造成数千人死亡，辨认身份的艰巨任务仍在继续，许多人仍在等待失踪亲人的消息。
+* To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.
+* 为了吸引台湾的工程师并窃取其芯片，中国采取了挖墙脚、走私和间谍活动的策略。
+* Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.
+* 在十多年前的地震发生后，许多8月灾难的受灾者已经重建了家园和生活。
+* The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.
+* 人们通过弥撒和守夜、聚会以及圣诞老人的亮相来庆祝这个节日。
+* Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.
+* 灾难性洪灾袭击尼泊尔三个月后，随着冬季的来临，人们正用铁锹和独轮手推车从家中铲除淤泥。我们的南亚记者Anupreeta Das报道了这场充满不确定性的重建工作。
+* There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.
+* 目前尚无人声称对该国西北部发生的这起袭击事件负责，而巴基斯坦当局正面临着武装暴力活动的激增。
+* Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.
+* 谢赫·哈西娜在2024年学生领导的革命后逃往印度，如今在她祖国面临死刑。
+* The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.
+* 这家处于涉及英伟达丑闻核心的数据中心公司也因涉嫌走私芯片正受到美国当局的调查。
+* As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.
+* 当“阿波罗 8 号”从月球返回时拍摄了一张地球的照片，照片中捕捉到了中国一次核试验的闪光——这是一个非同寻常的巧合，但近 60 年来一直未被注意到。
 
